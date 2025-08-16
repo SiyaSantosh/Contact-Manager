@@ -1,0 +1,216 @@
+2025-08-17 06:34:29.647 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - Starting ContactmanagerApplication using Java 21.0.8 with PID 23720 (C:\Users\vivek\Downloads\demo\demo\target\classes started by vivek in C:\Users\vivek\Downloads\demo\demo)
+2025-08-17 06:34:29.655 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-17 06:34:31.354 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-17 06:34:31.357 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-17 06:34:31.358 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-17 06:34:31.433 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-17 06:34:32.157 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-17 06:34:32.523 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 158c1d5e-c3c3-402e-b1ed-cc1eb8345785
+2025-08-17 06:34:32.524 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-17 06:34:32.578 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: SQLServerDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-17 06:34:34.558 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration initialized - Allowing origins: http://localhost:3000, http://127.0.0.1:3000
+2025-08-17 06:34:34.559 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration - Allowed methods: GET, POST, PUT, DELETE, OPTIONS
+2025-08-17 06:34:34.559 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration - Max age: 3600 seconds
+2025-08-17 06:34:35.975 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration source bean created successfully
+2025-08-17 06:34:36.029 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-17 06:34:36.073 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS mappings configured successfully for /api/** endpoints
+2025-08-17 06:34:36.475 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-17 06:34:36.518 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - Started ContactmanagerApplication in 7.598 seconds (process running for 8.219)
+2025-08-17 06:34:48.873 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-17 06:34:48.873 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-17 06:34:48.873 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-08-17 06:34:49.138 [http-nio-8080-exec-2] INFO  c.c.demo.controller.AuthController - Login attempt for user: siya@gmail.com
+2025-08-17 06:34:49.311 [http-nio-8080-exec-2] INFO  c.c.demo.controller.AuthController - User logged in successfully: siya@gmail.com (ID: 6)
+2025-08-17 06:34:49.418 [http-nio-8080-exec-3] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 06:34:49.500 [http-nio-8080-exec-3] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 3
+2025-08-17 06:34:49.529 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 06:34:49.541 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 3
+2025-08-17 06:35:18.355 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact deletion request - Contact: 29, User: 6
+2025-08-17 06:35:18.442 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact deleted successfully - Contact: 29, User: 6
+2025-08-17 06:35:18.455 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 06:35:18.470 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 2
+2025-08-17 06:35:28.652 [http-nio-8080-exec-9] INFO  c.c.d.controller.ContactController - Contact update request - Contact: 28, User: 6
+2025-08-17 06:35:28.710 [http-nio-8080-exec-9] INFO  c.c.d.controller.ContactController - Contact updated successfully - Contact: 28, User: 6
+2025-08-17 06:35:28.720 [http-nio-8080-exec-8] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 06:35:28.734 [http-nio-8080-exec-8] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 2
+2025-08-17 06:38:01.108 [Thread-5] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-08-17 06:38:01.126 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-17 06:38:01.130 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-17 06:38:08.049 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - Starting ContactmanagerApplication using Java 21.0.8 with PID 23720 (C:\Users\vivek\Downloads\demo\demo\target\classes started by vivek in C:\Users\vivek\Downloads\demo\demo)
+2025-08-17 06:38:08.049 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-17 06:38:08.613 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-17 06:38:08.613 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-17 06:38:08.654 [restartedMain] INFO  o.a.c.c.C.[Tomcat-2].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-17 06:38:08.764 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-08-17 06:38:08.812 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection ConnectionID:11 ClientConnectionId: 5e8aa604-ce42-4465-9375-2f0bf392f2c9
+2025-08-17 06:38:08.818 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-08-17 06:38:08.819 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: SQLServerDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-17 06:38:10.485 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration initialized - Allowing origins: http://localhost:3000, http://127.0.0.1:3000
+2025-08-17 06:38:10.485 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration - Allowed methods: GET, POST, PUT, DELETE, OPTIONS
+2025-08-17 06:38:10.485 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration - Max age: 3600 seconds
+2025-08-17 06:38:10.877 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration source bean created successfully
+2025-08-17 06:38:10.922 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-17 06:38:10.947 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS mappings configured successfully for /api/** endpoints
+2025-08-17 06:38:11.211 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - Started ContactmanagerApplication in 3.252 seconds (process running for 222.913)
+2025-08-17 07:03:38.921 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat-2].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-17 07:03:38.924 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-17 07:03:38.924 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-08-17 07:03:38.956 [http-nio-8080-exec-3] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:03:39.014 [http-nio-8080-exec-3] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 2
+2025-08-17 07:03:39.028 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:03:39.044 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 2
+2025-08-17 07:04:05.015 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact update request - Contact: 27, User: 6
+2025-08-17 07:04:05.062 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact updated successfully - Contact: 27, User: 6
+2025-08-17 07:04:05.069 [http-nio-8080-exec-8] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:04:05.085 [http-nio-8080-exec-8] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 2
+2025-08-17 07:13:29.541 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - Starting ContactmanagerApplication using Java 21.0.8 with PID 30128 (C:\Users\vivek\Downloads\demo\backend\target\classes started by vivek in C:\Users\vivek\Downloads\demo\backend)
+2025-08-17 07:13:29.541 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-17 07:13:31.750 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-17 07:13:31.758 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-17 07:13:31.760 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-17 07:13:31.846 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-17 07:13:32.641 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-17 07:13:33.173 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 9129b967-eafe-4cfc-afc0-9b6b72d94626
+2025-08-17 07:13:33.181 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-17 07:13:33.243 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: SQLServerDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-17 07:13:35.230 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration initialized - Allowing origins: http://localhost:3000, http://127.0.0.1:3000
+2025-08-17 07:13:35.230 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration - Allowed methods: GET, POST, PUT, DELETE, OPTIONS
+2025-08-17 07:13:35.230 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration - Max age: 3600 seconds
+2025-08-17 07:13:36.586 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration source bean created successfully
+2025-08-17 07:13:36.650 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-17 07:13:36.687 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS mappings configured successfully for /api/** endpoints
+2025-08-17 07:13:37.078 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-17 07:13:37.109 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - Started ContactmanagerApplication in 8.449 seconds (process running for 9.165)
+2025-08-17 07:13:48.834 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-17 07:13:48.834 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-17 07:13:48.839 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2025-08-17 07:13:48.937 [http-nio-8080-exec-1] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:13:49.166 [http-nio-8080-exec-1] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 2
+2025-08-17 07:13:49.257 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:13:49.271 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 2
+2025-08-17 07:13:52.924 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact deletion request - Contact: 28, User: 6
+2025-08-17 07:13:53.015 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact deleted successfully - Contact: 28, User: 6
+2025-08-17 07:13:53.027 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:13:53.041 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 1
+2025-08-17 07:13:55.223 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact deletion request - Contact: 27, User: 6
+2025-08-17 07:13:55.240 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact deleted successfully - Contact: 27, User: 6
+2025-08-17 07:13:55.249 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:13:55.263 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 0
+2025-08-17 07:24:20.095 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - Starting ContactmanagerApplication using Java 21.0.8 with PID 34196 (C:\Users\vivek\Desktop\backend\backend\target\classes started by vivek in C:\Users\vivek\Desktop\backend\backend)
+2025-08-17 07:24:20.101 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-17 07:24:21.824 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-17 07:24:21.824 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-17 07:24:21.824 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-17 07:24:21.901 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-17 07:24:22.529 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-17 07:24:22.914 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: dd7aa5a8-3ec2-464f-bac0-57bd1a32b275
+2025-08-17 07:24:22.914 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-17 07:24:22.956 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: SQLServerDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-17 07:24:24.655 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration initialized - Allowing origins: http://localhost:3000, http://127.0.0.1:3000
+2025-08-17 07:24:24.655 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration - Allowed methods: GET, POST, PUT, DELETE, OPTIONS
+2025-08-17 07:24:24.655 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration - Max age: 3600 seconds
+2025-08-17 07:24:26.018 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS configuration source bean created successfully
+2025-08-17 07:24:26.081 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-17 07:24:26.129 [restartedMain] INFO  c.c.demo.config.CorsConfig - CORS mappings configured successfully for /api/** endpoints
+2025-08-17 07:24:26.590 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-17 07:24:26.628 [restartedMain] INFO  c.c.demo.ContactmanagerApplication - Started ContactmanagerApplication in 7.363 seconds (process running for 8.0)
+2025-08-17 07:24:46.322 [http-nio-8080-exec-10] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-17 07:24:46.330 [http-nio-8080-exec-10] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-17 07:24:46.333 [http-nio-8080-exec-10] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-08-17 07:24:46.468 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:24:46.692 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 0
+2025-08-17 07:24:46.768 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact list request - User: 6, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:24:46.773 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 6, Count: 0
+2025-08-17 07:26:59.189 [http-nio-8080-exec-3] INFO  c.c.demo.controller.AuthController - Registration attempt for user: siya@gmail.com
+2025-08-17 07:26:59.279 [http-nio-8080-exec-3] INFO  c.c.demo.controller.AuthController - User registered successfully: siya@gmail.com (ID: 8)
+2025-08-17 07:27:19.192 [http-nio-8080-exec-1] INFO  c.c.demo.controller.AuthController - Login attempt for user: siya@gmail.com
+2025-08-17 07:27:19.209 [http-nio-8080-exec-1] WARN  c.c.demo.controller.AuthController - Login failed - Invalid credentials for user: siya@gmail.com
+2025-08-17 07:27:19.226 [http-nio-8080-exec-1] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.contactmanager.demo.exception.UnauthorizedAccessException: Invalid credentials]
+2025-08-17 07:27:24.373 [http-nio-8080-exec-10] INFO  c.c.demo.controller.AuthController - Login attempt for user: siya@gmail.com
+2025-08-17 07:27:24.388 [http-nio-8080-exec-10] WARN  c.c.demo.controller.AuthController - Login failed - Invalid credentials for user: siya@gmail.com
+2025-08-17 07:27:24.391 [http-nio-8080-exec-10] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.contactmanager.demo.exception.UnauthorizedAccessException: Invalid credentials]
+2025-08-17 07:27:36.478 [http-nio-8080-exec-5] INFO  c.c.demo.controller.AuthController - Login attempt for user: siya@gmail.com
+2025-08-17 07:27:36.485 [http-nio-8080-exec-5] INFO  c.c.demo.controller.AuthController - User logged in successfully: siya@gmail.com (ID: 8)
+2025-08-17 07:27:36.516 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:27:36.544 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 0
+2025-08-17 07:27:36.549 [http-nio-8080-exec-3] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:27:36.560 [http-nio-8080-exec-3] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 0
+2025-08-17 07:27:45.321 [http-nio-8080-exec-1] INFO  c.c.demo.controller.AuthController - Profile request for user ID: 8
+2025-08-17 07:27:45.327 [http-nio-8080-exec-1] INFO  c.c.demo.controller.AuthController - Profile retrieved successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:27:45.328 [http-nio-8080-exec-10] INFO  c.c.demo.controller.AuthController - Profile request for user ID: 8
+2025-08-17 07:27:45.337 [http-nio-8080-exec-10] INFO  c.c.demo.controller.AuthController - Profile retrieved successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:27:55.531 [http-nio-8080-exec-2] INFO  c.c.demo.controller.AuthController - Profile update request for user ID: 8
+2025-08-17 07:27:55.568 [http-nio-8080-exec-2] INFO  c.c.demo.controller.AuthController - Profile updated successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:28:25.839 [http-nio-8080-exec-8] INFO  c.c.demo.controller.AuthController - Password change request for user ID: 8
+2025-08-17 07:28:25.864 [http-nio-8080-exec-8] WARN  c.c.demo.controller.AuthController - Password change failed - Invalid current password for user: siya@gmail.com (ID: 8)
+2025-08-17 07:28:25.864 [http-nio-8080-exec-8] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.contactmanager.demo.exception.UnauthorizedAccessException: Current password is incorrect]
+2025-08-17 07:28:29.332 [http-nio-8080-exec-4] INFO  c.c.demo.controller.AuthController - Password change request for user ID: 8
+2025-08-17 07:28:29.349 [http-nio-8080-exec-4] INFO  c.c.demo.controller.AuthController - Password changed successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:28:48.439 [http-nio-8080-exec-3] INFO  c.c.demo.controller.AuthController - Login attempt for user: siya@gmail.com
+2025-08-17 07:28:48.454 [http-nio-8080-exec-3] INFO  c.c.demo.controller.AuthController - User logged in successfully: siya@gmail.com (ID: 8)
+2025-08-17 07:28:48.474 [http-nio-8080-exec-9] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:28:48.495 [http-nio-8080-exec-9] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 0
+2025-08-17 07:28:48.501 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:28:48.515 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 0
+2025-08-17 07:28:51.197 [http-nio-8080-exec-1] INFO  c.c.demo.controller.AuthController - Profile request for user ID: 8
+2025-08-17 07:28:51.204 [http-nio-8080-exec-1] INFO  c.c.demo.controller.AuthController - Profile retrieved successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:28:51.211 [http-nio-8080-exec-10] INFO  c.c.demo.controller.AuthController - Profile request for user ID: 8
+2025-08-17 07:28:51.216 [http-nio-8080-exec-10] INFO  c.c.demo.controller.AuthController - Profile retrieved successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:28:52.359 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:28:52.370 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 0
+2025-08-17 07:28:52.375 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:28:52.385 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 0
+2025-08-17 07:29:30.097 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact creation request - User: 8, Contact: 10 Pearls
+2025-08-17 07:29:30.162 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact created successfully - Contact: 32, User: 8
+2025-08-17 07:29:30.173 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:29:30.191 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 1
+2025-08-17 07:30:08.978 [http-nio-8080-exec-9] INFO  c.c.d.controller.ContactController - Contact update request - Contact: 32, User: 8
+2025-08-17 07:30:09.033 [http-nio-8080-exec-9] INFO  c.c.d.controller.ContactController - Contact updated successfully - Contact: 32, User: 8
+2025-08-17 07:30:09.042 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:30:09.057 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 1
+2025-08-17 07:30:18.522 [http-nio-8080-exec-1] INFO  c.c.d.controller.ContactController - Contact deletion request - Contact: 32, User: 8
+2025-08-17 07:30:18.555 [http-nio-8080-exec-1] INFO  c.c.d.controller.ContactController - Contact deleted successfully - Contact: 32, User: 8
+2025-08-17 07:30:18.568 [http-nio-8080-exec-10] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:30:18.582 [http-nio-8080-exec-10] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 0
+2025-08-17 07:30:41.124 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact creation request - User: 8, Contact: 10 pearls
+2025-08-17 07:30:41.166 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact created successfully - Contact: 33, User: 8
+2025-08-17 07:30:41.175 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:30:41.192 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 1
+2025-08-17 07:31:03.463 [http-nio-8080-exec-8] INFO  c.c.d.controller.ContactController - Contact creation request - User: 8, Contact: Intern Siya
+2025-08-17 07:31:03.483 [http-nio-8080-exec-8] INFO  c.c.d.controller.ContactController - Contact created successfully - Contact: 34, User: 8
+2025-08-17 07:31:03.496 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:31:03.504 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 2
+2025-08-17 07:31:32.869 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact creation request - User: 8, Contact: miss mariam
+2025-08-17 07:31:32.921 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact created successfully - Contact: 35, User: 8
+2025-08-17 07:31:32.927 [http-nio-8080-exec-3] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:31:32.951 [http-nio-8080-exec-3] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 3
+2025-08-17 07:31:47.653 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: oldest
+2025-08-17 07:31:47.678 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 3
+2025-08-17 07:31:52.567 [http-nio-8080-exec-10] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: recent
+2025-08-17 07:31:52.586 [http-nio-8080-exec-10] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 3
+2025-08-17 07:32:01.040 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact list request - User: 8, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:32:01.052 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 8, Count: 3
+2025-08-17 07:32:20.951 [http-nio-8080-exec-5] INFO  c.c.demo.controller.AuthController - Registration attempt for user: pealrs@gmail.com
+2025-08-17 07:32:20.971 [http-nio-8080-exec-5] INFO  c.c.demo.controller.AuthController - User registered successfully: pealrs@gmail.com (ID: 9)
+2025-08-17 07:32:32.379 [http-nio-8080-exec-8] INFO  c.c.demo.controller.AuthController - Login attempt for user: pearls@gmail.com
+2025-08-17 07:32:32.388 [http-nio-8080-exec-8] WARN  c.c.demo.controller.AuthController - Login failed - Invalid credentials for user: pearls@gmail.com
+2025-08-17 07:32:32.388 [http-nio-8080-exec-8] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.contactmanager.demo.exception.UnauthorizedAccessException: Invalid credentials]
+2025-08-17 07:32:38.261 [http-nio-8080-exec-4] INFO  c.c.demo.controller.AuthController - Login attempt for user: pearls@gmail.com
+2025-08-17 07:32:38.266 [http-nio-8080-exec-4] WARN  c.c.demo.controller.AuthController - Login failed - Invalid credentials for user: pearls@gmail.com
+2025-08-17 07:32:38.269 [http-nio-8080-exec-4] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.contactmanager.demo.exception.UnauthorizedAccessException: Invalid credentials]
+2025-08-17 07:32:53.600 [http-nio-8080-exec-7] INFO  c.c.demo.controller.AuthController - Login attempt for user: pealrs@gmail.com
+2025-08-17 07:32:53.612 [http-nio-8080-exec-7] INFO  c.c.demo.controller.AuthController - User logged in successfully: pealrs@gmail.com (ID: 9)
+2025-08-17 07:32:53.637 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact list request - User: 9, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:32:53.663 [http-nio-8080-exec-6] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 9, Count: 0
+2025-08-17 07:32:53.670 [http-nio-8080-exec-1] INFO  c.c.d.controller.ContactController - Contact list request - User: 9, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:32:53.680 [http-nio-8080-exec-1] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 9, Count: 0
+2025-08-17 07:33:12.826 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact creation request - User: 9, Contact: pearls contact 1
+2025-08-17 07:33:12.858 [http-nio-8080-exec-2] INFO  c.c.d.controller.ContactController - Contact created successfully - Contact: 36, User: 9
+2025-08-17 07:33:12.869 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact list request - User: 9, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:33:12.883 [http-nio-8080-exec-5] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 9, Count: 1
+2025-08-17 07:33:24.784 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact deletion request - Contact: 36, User: 9
+2025-08-17 07:33:24.805 [http-nio-8080-exec-4] INFO  c.c.d.controller.ContactController - Contact deleted successfully - Contact: 36, User: 9
+2025-08-17 07:33:24.816 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact list request - User: 9, Page: 0, Size: 10, Search: , Filter: all
+2025-08-17 07:33:24.825 [http-nio-8080-exec-7] INFO  c.c.d.controller.ContactController - Contact list retrieved successfully - User: 9, Count: 0
+2025-08-17 07:49:27.509 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-17 07:49:27.512 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

@@ -1,0 +1,34 @@
+2025-08-17 06:34:49.138 [http-nio-8080-exec-2] INFO  c.c.demo.controller.AuthController - Login attempt for user: siya@gmail.com
+2025-08-17 06:34:49.311 [http-nio-8080-exec-2] INFO  c.c.demo.controller.AuthController - User logged in successfully: siya@gmail.com (ID: 6)
+2025-08-17 07:26:59.189 [http-nio-8080-exec-3] INFO  c.c.demo.controller.AuthController - Registration attempt for user: siya@gmail.com
+2025-08-17 07:26:59.279 [http-nio-8080-exec-3] INFO  c.c.demo.controller.AuthController - User registered successfully: siya@gmail.com (ID: 8)
+2025-08-17 07:27:19.192 [http-nio-8080-exec-1] INFO  c.c.demo.controller.AuthController - Login attempt for user: siya@gmail.com
+2025-08-17 07:27:19.209 [http-nio-8080-exec-1] WARN  c.c.demo.controller.AuthController - Login failed - Invalid credentials for user: siya@gmail.com
+2025-08-17 07:27:24.373 [http-nio-8080-exec-10] INFO  c.c.demo.controller.AuthController - Login attempt for user: siya@gmail.com
+2025-08-17 07:27:24.388 [http-nio-8080-exec-10] WARN  c.c.demo.controller.AuthController - Login failed - Invalid credentials for user: siya@gmail.com
+2025-08-17 07:27:36.478 [http-nio-8080-exec-5] INFO  c.c.demo.controller.AuthController - Login attempt for user: siya@gmail.com
+2025-08-17 07:27:36.485 [http-nio-8080-exec-5] INFO  c.c.demo.controller.AuthController - User logged in successfully: siya@gmail.com (ID: 8)
+2025-08-17 07:27:45.321 [http-nio-8080-exec-1] INFO  c.c.demo.controller.AuthController - Profile request for user ID: 8
+2025-08-17 07:27:45.327 [http-nio-8080-exec-1] INFO  c.c.demo.controller.AuthController - Profile retrieved successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:27:45.328 [http-nio-8080-exec-10] INFO  c.c.demo.controller.AuthController - Profile request for user ID: 8
+2025-08-17 07:27:45.337 [http-nio-8080-exec-10] INFO  c.c.demo.controller.AuthController - Profile retrieved successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:27:55.531 [http-nio-8080-exec-2] INFO  c.c.demo.controller.AuthController - Profile update request for user ID: 8
+2025-08-17 07:27:55.568 [http-nio-8080-exec-2] INFO  c.c.demo.controller.AuthController - Profile updated successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:28:25.839 [http-nio-8080-exec-8] INFO  c.c.demo.controller.AuthController - Password change request for user ID: 8
+2025-08-17 07:28:25.864 [http-nio-8080-exec-8] WARN  c.c.demo.controller.AuthController - Password change failed - Invalid current password for user: siya@gmail.com (ID: 8)
+2025-08-17 07:28:29.332 [http-nio-8080-exec-4] INFO  c.c.demo.controller.AuthController - Password change request for user ID: 8
+2025-08-17 07:28:29.349 [http-nio-8080-exec-4] INFO  c.c.demo.controller.AuthController - Password changed successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:28:48.439 [http-nio-8080-exec-3] INFO  c.c.demo.controller.AuthController - Login attempt for user: siya@gmail.com
+2025-08-17 07:28:48.454 [http-nio-8080-exec-3] INFO  c.c.demo.controller.AuthController - User logged in successfully: siya@gmail.com (ID: 8)
+2025-08-17 07:28:51.197 [http-nio-8080-exec-1] INFO  c.c.demo.controller.AuthController - Profile request for user ID: 8
+2025-08-17 07:28:51.204 [http-nio-8080-exec-1] INFO  c.c.demo.controller.AuthController - Profile retrieved successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:28:51.211 [http-nio-8080-exec-10] INFO  c.c.demo.controller.AuthController - Profile request for user ID: 8
+2025-08-17 07:28:51.216 [http-nio-8080-exec-10] INFO  c.c.demo.controller.AuthController - Profile retrieved successfully for user: siya@gmail.com (ID: 8)
+2025-08-17 07:32:20.951 [http-nio-8080-exec-5] INFO  c.c.demo.controller.AuthController - Registration attempt for user: pealrs@gmail.com
+2025-08-17 07:32:20.971 [http-nio-8080-exec-5] INFO  c.c.demo.controller.AuthController - User registered successfully: pealrs@gmail.com (ID: 9)
+2025-08-17 07:32:32.379 [http-nio-8080-exec-8] INFO  c.c.demo.controller.AuthController - Login attempt for user: pearls@gmail.com
+2025-08-17 07:32:32.388 [http-nio-8080-exec-8] WARN  c.c.demo.controller.AuthController - Login failed - Invalid credentials for user: pearls@gmail.com
+2025-08-17 07:32:38.261 [http-nio-8080-exec-4] INFO  c.c.demo.controller.AuthController - Login attempt for user: pearls@gmail.com
+2025-08-17 07:32:38.266 [http-nio-8080-exec-4] WARN  c.c.demo.controller.AuthController - Login failed - Invalid credentials for user: pearls@gmail.com
+2025-08-17 07:32:53.600 [http-nio-8080-exec-7] INFO  c.c.demo.controller.AuthController - Login attempt for user: pealrs@gmail.com
+2025-08-17 07:32:53.612 [http-nio-8080-exec-7] INFO  c.c.demo.controller.AuthController - User logged in successfully: pealrs@gmail.com (ID: 9)
